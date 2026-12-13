@@ -898,7 +898,7 @@
                     <div class="track"></div>
                     <div>
                         <h3 data-t="welcome">Recepción</h3>
-                        <p>17:30 hs</p>
+                        <p data-t="welcomeTime">17:30 hs</p>
                     </div>
                 </div>
                 <div class="timeline-item">
@@ -906,7 +906,7 @@
                     <div class="track"></div>
                     <div>
                         <h3 data-t="ceremony">Ceremonia</h3>
-                        <p>18:00 hs</p>
+                        <p data-t="ceremonyTime">18:00 hs</p>
                     </div>
                 </div>
                 <div class="timeline-item">
@@ -914,7 +914,7 @@
                     <div class="track"></div>
                     <div>
                         <h3 data-t="dinner">Cena</h3>
-                        <p>19:30 hs</p>
+                        <p data-t="dinnerTime">19:30 hs</p>
                     </div>
                 </div>
                 <div class="timeline-item">
@@ -922,7 +922,7 @@
                     <div class="track"></div>
                     <div>
                         <h3 data-t="party">Fiesta</h3>
-                        <p>21:00 hs</p>
+                        <p data-t="partyTime">21:00 hs</p>
                     </div>
                 </div>
             </div>
@@ -1036,9 +1036,13 @@
             timelineScript: 'El gran día',
             timelineText: 'Así será el día de nuestra boda.',
             welcome: 'Recepción',
-            ceremony: 'Ceremonia',
-            dinner: 'Cena',
-            party: 'Fiesta',
+welcomeTime: '17:30 hs',
+ceremony: 'Ceremonia',
+ceremonyTime: '18:00 hs',
+dinner: 'Cena',
+dinnerTime: '19:30 hs',
+party: 'Fiesta',
+partyTime: '21:00 hs',
             pending: 'Horario por confirmar',
             dressScript: 'Cocktail',
 dressText: 'Elegante y relajado. Nos encantaría verlos con colores vibrantes, telas ligeras y un toque de romanticismo, inspirados en la naturaleza patagónica.',
@@ -1089,9 +1093,13 @@ travelTitle: 'Viaje y alojamiento',
             timelineScript: 'Unser großer Tag',
             timelineText: 'So verbringen wir unseren Hochzeitstag mit euch.',
             welcome: 'Empfang',
-            ceremony: 'Zeremonie',
-            dinner: 'Abendessen',
-            party: 'Feier',
+welcomeTime: '17:30 Uhr',
+ceremony: 'Zeremonie',
+ceremonyTime: '18:00 Uhr',
+dinner: 'Abendessen',
+dinnerTime: '19:30 Uhr',
+party: 'Feier',
+partyTime: '21:00 Uhr',
             pending: 'Uhrzeit folgt',
             dressScript: 'Cocktail',
             dressText: 'Elegant und entspannt. Wir freuen uns über leuchtende Farben, luftige Stoffe und ein Hauch verspielter Romantik, inspiriert von Patagoniens Natur.',
