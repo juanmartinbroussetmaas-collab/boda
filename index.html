@@ -793,7 +793,31 @@
  .envelope-instruction { font-size:clamp(7px, 1.5vw, 11px); }
 }
 @media(prefers-reduced-motion:reduce) { .intro.opening .envelope-wrap { animation:none; } }
+.travel-info {
+    margin-top: 30px;
+}
 
+.travel-item {
+    padding: 22px 0;
+    border-bottom: 1px solid #d5d0c2;
+}
+
+.travel-item h3 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.travel-item p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #62685b;
+    margin: 0;
+}
+
+.travel-item:last-child {
+    border-bottom: none;
+}
     </style>
 </head>
 <body>
@@ -959,11 +983,22 @@
                 <h2 data-t="travelTitle">Viaje y alojamiento</h2>
                 <div class="script" data-t="travelScript">Anreise und Unterkunft</div>
                 <p class="prose" data-t="travelText">Te compartimos algunas recomendaciones para que tu experiencia en Bariloche sea increíble. Pronto agregaremos opciones de hoteles, traslados y lugares para conocer.</p>
-                <div class="travel-options">
-                    <a href="https://www.google.com/maps/search/?api=1&query=hoteles+Bariloche" target="_blank" rel="noopener" data-t="hotels">Hoteles ↗</a>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Americana+Eventos+Bariloche" target="_blank" rel="noopener" data-t="transport">Cómo llegar ↗</a>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Bariloche+Argentina" target="_blank" rel="noopener" data-t="explore">Qué hacer ↗</a>
-                </div>
+                <div class="travel-info">
+    <div class="travel-item">
+        <h3 data-t="stayTitle">Alojamiento</h3>
+        <p data-t="stayText"></p>
+    </div>
+
+    <div class="travel-item">
+        <h3 data-t="mobilityTitle">Movilidad</h3>
+        <p data-t="mobilityText"></p>
+    </div>
+
+    <div class="travel-item">
+        <h3 data-t="paymentTitle">Medios de pago</h3>
+        <p data-t="paymentText"></p>
+    </div>
+</div>
             </div>
             <div class="travel-art reveal"></div>
         </section>
@@ -1048,12 +1083,15 @@ partyTime: '21:00 hs',
 dressText: 'Elegante y relajado. Nos encantaría verlos con colores vibrantes, telas ligeras y un toque de romanticismo, inspirados en la naturaleza patagónica.',
 paletteHint: 'Paleta de colores orientativa, no obligatoria. Les pedimos evitar el blanco y el negro.',
 travelTitle: 'Viaje y alojamiento',
-            travelTitle: 'Viaje y alojamiento',
-            travelScript: 'Nos vemos en Bariloche',
-            travelText: 'Te compartimos algunas recomendaciones para que tu experiencia en Bariloche sea increíble. Pronto agregaremos opciones de hoteles, traslados y lugares para conocer.',
-            hotels: 'Hoteles ↗',
-            transport: 'Cómo llegar ↗',
-            explore: 'Qué hacer ↗',
+            travelTitle: 'Información útil',
+travelScript: 'Nos vemos en Bariloche',
+travelText: 'Algunas recomendaciones para disfrutar al máximo de su estadía.',
+stayTitle: 'Alojamiento',
+stayText: 'La celebración tendrá lugar en la zona del Lago Gutiérrez, a unos 20–30 minutos en auto desde el centro de Bariloche. Les recomendamos alojarse en la ciudad o directamente en los alrededores del lago.',
+mobilityTitle: 'Movilidad',
+mobilityText: 'Recomendamos utilizar Uber por su comodidad, calidad de servicio y la posibilidad de pagar directamente con tarjeta desde la aplicación.',
+paymentTitle: 'Medios de pago',
+paymentText: 'Recomendamos pagar con tarjeta de crédito o débito y disponer de algo de efectivo en pesos argentinos para pequeños gastos.',
             rsvpTitle: 'Confirmá tu asistencia',
             rsvpScript: 'Nos vemos en Bariloche',
             rsvpText: 'Nos encantaría compartir este día con vos. Completá el formulario para probar la experiencia de confirmación.',
@@ -1104,12 +1142,15 @@ partyTime: '21:00 Uhr',
             dressScript: 'Cocktail',
             dressText: 'Elegant und entspannt. Wir freuen uns über leuchtende Farben, luftige Stoffe und ein Hauch verspielter Romantik, inspiriert von Patagoniens Natur.',
             paletteHint: 'Farbpalette zur Inspiration, nicht verpflichtend, aber bitte kein Weiß oder Schwarz.',
-            travelTitle: 'Anreise und Unterkunft',
-            travelScript: 'Wir sehen uns in Bariloche',
-            travelText: 'Wir teilen einige Empfehlungen für einen wunderschönen Aufenthalt in Bariloche. Hotels, Transfers und Ausflugstipps ergänzen wir in Kürze.',
-            hotels: 'Hotels ↗',
-            transport: 'Anreise ↗',
-            explore: 'Entdecken ↗',
+            travelTitle: 'Gut zu wissen',
+travelScript: 'Wir sehen uns in Bariloche',
+travelText: 'Ein paar Empfehlungen für einen schönen Aufenthalt in Bariloche.',
+stayTitle: 'Unterkunft',
+stayText: 'Unsere Hochzeitsfeier findet am Lago Gutiérrez statt, etwa 20–30 Autominuten vom Stadtzentrum Bariloches entfernt. Wir empfehlen euch, eine Unterkunft in Bariloche oder direkt in der Umgebung des Sees zu buchen.',
+mobilityTitle: 'Mobilität',
+mobilityText: 'Für Fahrten in und um Bariloche empfehlen wir Uber – aufgrund des komfortablen Services und der Möglichkeit, bequem per Karte direkt in der App zu bezahlen.',
+paymentTitle: 'Bezahlung',
+paymentText: 'Wir empfehlen, möglichst mit Kredit- oder Debitkarte zu bezahlen und etwas Bargeld in argentinischen Pesos für kleinere Ausgaben dabeizuhaben.',
             rsvpTitle: 'Bitte bestätigt eure Teilnahme',
             rsvpScript: 'Wir freuen uns auf euch',
             rsvpText: 'Wir freuen uns, diesen Tag mit euch zu verbringen. Probiert hier das Anmeldeformular aus.',
